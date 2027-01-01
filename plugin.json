@@ -1,0 +1,8 @@
+{
+  "name": "santi-tiktok-montage",
+  "description": "End-to-end Antigravity plugin and FFmpeg pipeline for turning Santi Oficial YouTube Shorts into 1080x1920 @ 60fps English TikTok story montages.",
+  "version": "1.0.0",
+  "author": {
+    "name": "santi-tiktok-montage"
+  }
+}

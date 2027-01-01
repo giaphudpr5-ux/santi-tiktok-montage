@@ -1,0 +1,32 @@
+# Video & media outputs
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+
+# Generated intermediate artifacts
+*.ass
+*.srt
+*.jpg
+*.jpeg
+*.png
+scratch/
+output/
+sheets/
+
+# Secrets & environment
+.env
+.env.*
+*.secret
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
