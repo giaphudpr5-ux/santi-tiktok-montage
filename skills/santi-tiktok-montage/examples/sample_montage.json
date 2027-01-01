@@ -1,0 +1,40 @@
+{
+  "montages": [
+    {
+      "name": "Santi_SampleStory_Montage_EN_1.1x.mp4",
+      "bar_color": "#FF2E93",
+      "clips": [
+        {
+          "file": "CLIP_1_FILENAME.mp4",
+          "start": 0.0,
+          "end": 14.0,
+          "chapter": ["ACT 1", "THE SETUP"],
+          "punches": [3.5, 11.2],
+          "reactions": [
+            [11.3, 2.2, "WAIT FOR IT!!"]
+          ],
+          "subs": [
+            [0.4, 3.0, "Wait... did Mom really hide the snacks?!"],
+            [4.0, 7.5, "Let's check behind the counter!"],
+            [10.8, 13.5, "JACKPOT!!"]
+          ]
+        },
+        {
+          "file": "CLIP_2_FILENAME.mp4",
+          "start": 0.5,
+          "end": 16.5,
+          "chapter": ["ACT 2", "THE ESCALATION"],
+          "punches": [8.4],
+          "reactions": [
+            [8.5, 2.2, "BUSTED!!"]
+          ],
+          "subs": [
+            [0.8, 3.6, "Act natural, she's coming!"],
+            [8.0, 11.0, "WHAT ARE YOU DOING?!"],
+            [12.0, 15.8, "Nothing, Mom!!"]
+          ]
+        }
+      ]
+    }
+  ]
+}
